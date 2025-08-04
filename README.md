@@ -33,8 +33,10 @@ This Flutter application allows users to **upload an image**, **extract temperat
 
 | Select Image | Extracted Text & Comparison |
 
-<img width="189" height="406" alt="Screenshot 2025-08-04 001312" src="https://github.com/user-attachments/assets/aac9a249-f640-4436-80d5-b9e2c6f1a4bf" />
-<img width="185" height="401" alt="Screenshot 2025-08-04 001333" src="https://github.com/user-attachments/assets/f1473241-972c-4897-aa79-88236da12f96" />
+<img width="182" height="389" alt="Screenshot 2025-08-04 001312" src="https://github.com/user-attachments/assets/2126dcfd-8d24-4435-b4fe-cce841c490cf" />
+
+<img width="181" height="391" alt="Screenshot 2025-08-04 001333" src="https://github.com/user-attachments/assets/ac71acf0-efc3-4d90-91e1-6ea71ba63d71" />
+
 
 
 
